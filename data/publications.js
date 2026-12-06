@@ -497,11 +497,14 @@ window.SITE.publications = [
     "links": { "doi": "10.23919/acc50511.2021.9483100", "arxiv": "https://arxiv.org/abs/2103.11949" }
   },
   {
-    "id": "baharikordabad2019emotional",
+    "id": "baharikordabad2020emotional",
     "title": "Emotional Learning Based Intelligent Controller for MIMO Peripheral Milling Process",
     "authors": ["A. Bahari Kordabad", "M. Boroushaki"],
     "venue": "Journal of Applied and Computational Mechanics",
-    "year": 2019,
+    "year": 2020,
+    "volume": "6",
+    "number": "3",
+    "pages": "480–492",
     "type": "journal",
     "status": null,
     "themes": [],
