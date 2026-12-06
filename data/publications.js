@@ -19,6 +19,42 @@ window.SITE = window.SITE || {};
 
 window.SITE.publications = [
   {
+    "id": "baharikordabad2026sdecertificates",
+    "title": "Complete Certificates for Temporal Specifications on Stochastic Differential Equations",
+    "authors": ["A. Bahari Kordabad", "R. Majumdar", "M. H. Mamduhi", "S. Soudjani"],
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "type": "preprint",
+    "status": null,
+    "themes": ["certificates", "stl"],
+    "selected": false,
+    "links": { "arxiv": "https://arxiv.org/abs/2611.41713" }
+  },
+  {
+    "id": "baharikordabad2026longrun",
+    "title": "Complete Certificates for Long-Run Average Costs",
+    "authors": ["A. Bahari Kordabad", "R. Majumdar", "V. R. Sathiyanarayana", "S. Soudjani"],
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "type": "preprint",
+    "status": null,
+    "themes": ["certificates", "rl"],
+    "selected": false,
+    "links": { "arxiv": "https://arxiv.org/abs/2611.36435" }
+  },
+  {
+    "id": "baharikordabad2026integerfree",
+    "title": "Integer-Free Control Synthesis for Signal Temporal Logic via Ranked Implicants",
+    "authors": ["A. Bahari Kordabad", "M. H. Mamduhi", "S. Soudjani"],
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "type": "preprint",
+    "status": null,
+    "themes": ["stl", "mpc"],
+    "selected": false,
+    "links": { "arxiv": "https://arxiv.org/abs/2610.20969" }
+  },
+  {
     "id": "baharikordabad2026context",
     "title": "Context-Triggered Robust MPC for Temporal Logic Specifications",
     "authors": ["A. Bahari Kordabad", "S. P. Nayak", "S. Soudjani", "A.-K. Schmuck"],
@@ -87,11 +123,13 @@ window.SITE.publications = [
     "authors": ["A. Valaei", "A. Bahari Kordabad", "S. Soudjani"],
     "venue": "Engineering Applications of Artificial Intelligence",
     "year": 2026,
+    "volume": "184",
+    "article": "116312",
     "type": "journal",
-    "status": "accepted",
+    "status": null,
     "themes": ["rl"],
     "selected": false,
-    "links": { "arxiv": "https://arxiv.org/abs/2511.02095" }
+    "links": { "doi": "10.1016/j.engappai.2026.116312", "arxiv": "https://arxiv.org/abs/2511.02095" }
   },
   {
     "id": "baharikordabad2025sos",

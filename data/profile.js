@@ -354,5 +354,5 @@ window.SITE.profile = {
       kind: { en: "Teaching, in Norwegian", de: "Lehre, auf Norwegisch" }, url: "https://1drv.ms/p/s!AmLAwer5vhiGqDQUf0TBeXMjUoCO?e=C8N3IE" }
   ],
 
-  updated: "2026-09-11"
+  updated: "2026-12-06"
 };
